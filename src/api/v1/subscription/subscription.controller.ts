@@ -1,4 +1,4 @@
-import { Controller, Post, Get, Put, Delete, Body, UseGuards,Param, BadRequestException} from '@nestjs/common';
+import { Controller, Post, Get, Put, Delete, Body, UseGuards,Param, BadRequestException, Patch} from '@nestjs/common';
 import { AuthGuard } from '../../../common/guards/auth.guards';
 import { RolesGuard } from '../../../common/guards/roles.guards';
 import { Roles } from '../../../common/decorators/roles.decorator';
@@ -39,7 +39,7 @@ export class SubscriptionController {
     return this.service.findOne(id);
   }
 
-  @Put(':id')
+  @Patch(':id')
   update(@Param('id') id: string, @Body() dto: UpdateSubscriptionDto) {
     return this.service.update(id, dto);
   }

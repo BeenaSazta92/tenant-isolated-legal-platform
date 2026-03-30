@@ -4,6 +4,10 @@
 - POST /register -> only system admin 
 - POST /login
 - POST /logout
+- POST /forget-password
+- POST /verify-otp
+- POST /reset-password
+- POST /refresh-token
 
 
 ## userRouter
@@ -11,4 +15,25 @@
 - GET /users
 - GET /user/me 
 
+## Firm 
 
+-GET /firm -> GET ALL
+-POST /firm -> add 
+-GET /firm{id}
+-PATCH /firm/{id}
+
+## subscription 
+-POST /subscription -> add 
+-GET /subscription{id}
+-GET /subscription -> GET ALL
+-GET /subscription/default
+-PATCH /subscription/{id}
+
+
+## Document 
+-POST /documents -> upload/add doc 
+-POST /documents/{id}/share -> share with client  
+-GET /documents{id}
+-GET /documents -> GET ALL
+-GET /documents/shared-with-me 
+-GET /documents/search?filter=test123

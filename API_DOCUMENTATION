@@ -1,0 +1,14 @@
+# multi tenant legal docs APIs
+
+## authRouter
+- POST /register -> only system admin 
+- POST /login
+- POST /logout
+
+
+## userRouter
+- POST /user -> firm level user
+- GET /users
+- GET /user/me 
+
+
